@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Tiendas de Instrumentos de Música en Windows</title>
+  <meta name="description" content="Guía operativa para tiendas de instrumentos de música: inventario por familias, trazabilidad por número de serie, venta combinada con accesorios, taller de lutería y VeriFactu en Windows local.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/tpv-tienda-instrumentos-musica-windows/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TPV para Tiendas de Instrumentos de Música en Windows">
+  <meta property="og:description" content="Cómo ordenar instrumentos por familias y número de serie, combinar accesorios en mostrador, documentar reparaciones y preparar VeriFactu en local sobre Windows.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/tpv-tienda-instrumentos-musica-windows/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Tiendas de Instrumentos de Música en Windows">
+  <meta name="twitter:description" content="Control de números de serie, accesorios, taller de lutería, garantías y facturación VeriFactu en Windows para tiendas de música.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "TPV para Tiendas de Instrumentos de Música en Windows",
+    "description": "Guía práctica para comercios musicales sobre inventario por familias, control por número de serie, ventas combinadas de instrumentos y accesorios, garantías y VeriFactu en Windows.",
+    "inLanguage": "es",
+    "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/tpv-tienda-instrumentos-musica-windows/",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Carrito5 TPV Tienda de Instrumentos de Música",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.carrito5.com/tpv-tienda-instrumentos-musica.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Por qué es importante registrar el número de serie en una tienda de instrumentos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En guitarras, teclados, amplificadores o instrumentos de viento donde cada venta pesa mucho, vincular el número de serie al ticket o factura y al cliente permite verificar garantías, gestionar devoluciones y dejar rastro ante el fabricante o el servicio técnico."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué incluye el Plan Inicio gratuito de Carrito5 para una tienda de música?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El Plan Inicio es gratuito en Windows local hasta 50 facturas al mes y mantiene ilimitados los artículos, clientes y proveedores, lo que encaja con tiendas de instrumentos que tienen pocas ventas al día."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuáles son los plazos vigentes de VeriFactu para comercios musicales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El calendario vigente del Real Decreto 1007/2023 fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Cualquier referencia a un posible aplazamiento a octubre de 2028 no está publicada de forma firme en el BOE."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #3730a3;
+      --accent-soft: #e0e7ff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #312e81);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    nav a {
+      color: #c7d2fe;
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 {
+      margin: 0.75rem 0 0.5rem;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      line-height: 1.2;
+    }
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin: 1.25rem 0;
+    }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 1.35rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem 1.25rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Navegación principal">
+        <a href="./">Guía TPV Tienda de Música</a>
+        <a href="./accesorios-luthier-y-garantias.html">Accesorios, taller de lutería y garantías</a>
+      </nav>
+      <h1>TPV para Tiendas de Instrumentos de Música en Windows</h1>
+      <p>Cómo organizar familias de instrumentos, controlar el número de serie de piezas clave, agilizar ventas combinadas con accesorios y emitir tickets con VeriFactu desde el ordenador del mostrador.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>El reto diario del comercio musical: rotación de accesorios e instrumentos únicos</h2>
+      <p>En una tienda de instrumentos musicales conviven consumibles de compra rápida —cuerdas, púas, baquetas, cañas o partituras— con guitarras, teclados, equipos de sonido o instrumentos de viento donde pocas ventas al día sostienen la facturación y cada venta pesa mucho. Sin un criterio claro en mostrador, localizar una referencia concreta o comprobar a qué cliente se vendió un número de serie puede frenar la atención y complicar una garantía.</p>
+      <p>Trabajar con un <a href="https://www.carrito5.com/tpv-tienda-instrumentos-musica.html">TPV Carrito5 para tiendas de instrumentos de música</a> instalado como programa de escritorio en Windows permite gestionar caja e inventario en local, consultar referencias con agilidad en mostrador y emitir tickets y facturas ordenados sin depender de una app móvil.</p>
+      <div class="callout">
+        <strong>Recomendación de mostrador:</strong> separa el catálogo por familias (cuerda, viento, teclado, percusión, audio, accesorios y partituras) y deja registrado el número de serie en la línea de venta cuando se trata de instrumentos de valor.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Organización del inventario y operativa de venta combinada</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Área de la tienda</th>
+            <th>Criterio en el TPV</th>
+            <th>Control obtenido</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Guitarras, bajos, pianos y viento</td>
+            <td>Ficha por marca/modelo y trazabilidad por número de serie</td>
+            <td>Respaldo claro para garantías, devoluciones y seguros</td>
+          </tr>
+          <tr>
+            <td>Cuerdas, cañas, baquetas y cables</td>
+            <td>Etiquetado por calibre, dureza o medida y lectura de código de barras</td>
+            <td>Venta combinada rápida junto al instrumento principal</td>
+          </tr>
+          <tr>
+            <td>Libros y métodos de estudio</td>
+            <td>Clasificación por editorial, instrumento y nivel o ISBN</td>
+            <td>Consulta inmediata para alumnos, academias y conservatorios</td>
+          </tr>
+          <tr>
+            <td>Ajustes y reparaciones</td>
+            <td>Parte de depósito vinculado al cliente y detalle de horas y repuestos</td>
+            <td>Control de custodia desde la recepción hasta la entrega</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Si el negocio combina venta de instrumentos con reposición frecuente de consumibles o servicio técnico propio, conviene revisar también las guías específicas de <a href="https://www.carrito5.com/tpv-accesorios-partituras-musica.html">TPV para accesorios de música, cuerdas y partituras</a> y de <a href="https://www.carrito5.com/tpv-taller-luthier-reparacion-instrumentos.html">gestión de taller de lutería y reparación de instrumentos</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>VeriFactu, funcionamiento en Windows local y modalidades de licencia</h2>
+      <p>La adaptación fiscal es un punto clave al renovar el sistema de caja. Según el calendario vigente recogido en el <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840" rel="noopener">Real Decreto 1007/2023 (VeriFactu)</a>, la obligación entra en vigor el <strong>1 de enero de 2027</strong> para sociedades y el <strong>1 de julio de 2027</strong> para autónomos. Si consultas informaciones sobre un posible aplazamiento a octubre de 2028, ten presente que esa prórroga no figura publicada de forma firme en el BOE, por lo que conviene consultar siempre el texto oficial vigente y el criterio de tu asesoría.</p>
+      <ul>
+        <li><strong>Plan Inicio gratis:</strong> permite trabajar en Windows local sin cuota mensual hasta <strong>50 facturas al mes</strong>, manteniendo <strong>artículos, clientes y proveedores ilimitados</strong>, una opción práctica cuando el comercio realiza pocas ventas al día o quiere probar su catálogo completo antes de ampliar.</li>
+        <li><strong>Licencia perpetua en Windows local:</strong> pago único de <strong>333 EUR</strong> para instalar y usar el programa en el equipo de tienda sin suscripciones mensuales.</li>
+        <li><strong>Alternativa en la nube (Cuanube):</strong> modalidad opcional por <strong>99,99 EUR/mes</strong> si la empresa prefiere infraestructura cloud.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Preguntas frecuentes del mostrador musical</h2>
+      <ul>
+        <li><strong>¿Cómo se agiliza la venta de un instrumento junto con funda, afinador y cuerdas?</strong> Buscando por familia o lector de códigos para añadir cada complemento al mismo ticket y descontar todas las existencias a la vez. Ampliamos el detalle en el <a href="./accesorios-luthier-y-garantias.html">anexo de accesorios, taller de lutería y garantías</a>.</li>
+        <li><strong>¿El Plan Inicio gratuito limita el número de partituras o referencias?</strong> No: el límite del Plan Inicio son 50 facturas mensuales, mientras que artículos, clientes y proveedores permanecen ilimitados.</li>
+        <li><strong>¿Se puede trabajar si se corta internet en el local?</strong> Al instalarse como TPV de escritorio en Windows local, la base de datos y la caja siguen disponibles en el ordenador de mostrador sin depender de una conexión permanente.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Guía técnica independiente para comercios de instrumentos de música · <a href="./accesorios-luthier-y-garantias.html">Ver guía de accesorios, lutería y garantías</a></p>
+  </footer>
+</body>
+</html>
